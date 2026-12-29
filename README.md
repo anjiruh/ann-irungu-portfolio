@@ -12,5 +12,5 @@ Responsive five-page professional portfolio built with HTML, CSS and JavaScript.
 ## Notes
 - Static website; no paid hosting, database or build tools required.
 - Email link opens a visitor's email application, not a hosted form.
-- Homepage portrait is an illustration placeholder, not a photo of Ann.
-- A downloadable CV has not yet been added.
+- The homepage uses Ann's own uploaded professional headshot.
+- The full CV is shared on request via the email link on the homepage and Contact page.
